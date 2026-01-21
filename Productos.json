@@ -1,0 +1,26 @@
+[
+  {
+    "imagen": "imagenes/imagen1.png",
+    "nombre": "Balón oficial",
+    "caracteristicas": {
+      "precio": 20,
+      "modelo": "Modelo1"
+    }
+  },
+  {
+    "imagen": "imagenes/imagen2.png",
+    "nombre": "Raqueta",
+    "caracteristicas": {
+      "precio": 15,
+      "modelo": "Modelo antiguo"
+    }
+  },
+  {
+    "imagen": "imagenes/imagen3.png",
+    "nombre": "Botas",
+    "caracteristicas": {
+      "precio": 10,
+      "modelo": "Nuevo"
+    }
+  }
+]
